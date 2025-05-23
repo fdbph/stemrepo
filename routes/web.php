@@ -6,7 +6,8 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::group(['namespace' => 'App\Http\Controllers'], function () {
-    Route::get('dashboard', 'DashboardController@index');
-});
+
+  Route::get('dashboard', 'App\Http\Controllers\DashboardController@index');
+  
+    Route::get('researchers', 'App\Http\Controllers\ResearcherController@index');
 

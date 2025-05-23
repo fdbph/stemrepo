@@ -1765,7 +1765,21 @@
                     data: [400, 430, 448, 470, 540, 580]
                 }],
             xaxis: {
-                categories: ['South Korea', 'Canada', 'United Kingdom', 'Netherlands', 'Italy', 'France']
+                categories: [
+                  'Physics',
+                   'Biology',
+                   'Chemistry',
+                   'Engineering',
+                   'Mathematics',
+                   'Environmental Science',
+                   'Genetics',
+                   'Neuroscience',
+                   'Astronomy',
+                   'Microbiology',
+                   'Robotics',
+                   'Artificial Intelligence',
+                   'Nanotechnology'
+                ]
 
             }
         }

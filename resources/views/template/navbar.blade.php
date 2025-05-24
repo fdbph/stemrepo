@@ -1,5 +1,5 @@
 <ul id="side-menu" class="sidebar-menu">
-    <li><a href="#"><i class="icon-home mr-1"></i> Dashboard</a></li>
+    <li><a href="/dashboard"><i class="icon-home mr-1"></i> Dashboard</a></li>
     <li class="dropdown"><a href="#"><i class="icon-settings mr-1"></i>Manage</a>
         <ul>
             <li><a href="/researchers"><i class="icon-rocket"></i>Researchers</a></li>

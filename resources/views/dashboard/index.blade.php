@@ -3,9 +3,6 @@
 @push('styles')
 
 
-    <!-- START: Custom CSS-->
-    <link rel="stylesheet" href="dist/css/main.css">
-    <!-- END: Custom CSS-->
 
     <!-- START: Page CSS-->
     <link rel="stylesheet" href="dist/vendors/chartjs/Chart.min.css">
@@ -21,12 +18,7 @@
     <link rel="stylesheet" href="dist/vendors/jquery-jvectormap/jquery-jvectormap-2.0.3.css">
     <!-- END: Page CSS-->
 
-    <style>
-        .horizontal-menu #header-fix .logo-bar {
-            background: transparent;
-            border-right: 1px solid var(--headerbordercolor);
-            width: 200px;
-    </style>
+
 
 
 @endpush
@@ -42,10 +34,6 @@
                         <div class="w-sm-100 mr-auto"><h4 class="mb-0">Dashboard</h4>
                             <p>Welcome to liner admin panel</p></div>
 
-                        <ol class="breadcrumb bg-transparent align-self-center m-0 p-0">
-                            <li class="breadcrumb-item"><a href="#">Home</a></li>
-                            <li class="breadcrumb-item active">Dashboard</li>
-                        </ol>
                     </div>
                 </div>
             </div>

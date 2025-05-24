@@ -20,10 +20,7 @@
         <!-- START: Menu-->
         @include('template.navbar')
         <!-- END: Menu-->
-        <ol class="breadcrumb bg-transparent align-self-center m-0 p-0 ml-auto">
-            <li class="breadcrumb-item"><a href="#">Application</a></li>
-            <li class="breadcrumb-item active">Dashboard</li>
-        </ol>
+
     </div>
 </div>
 <!-- END: Main Menu-->

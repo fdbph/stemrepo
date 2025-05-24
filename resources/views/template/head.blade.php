@@ -6,7 +6,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Pick Admin</title>
+    <title>Stemhub Admin </title>
     <link rel="shortcut icon" href="dist/images/favicon.ico" />
     <meta name="viewport" content="width=device-width,initial-scale=1">
 
@@ -17,6 +17,19 @@
     <link rel="stylesheet" href="dist/vendors/simple-line-icons/css/simple-line-icons.css">
     <link rel="stylesheet" href="dist/vendors/flags-icon/css/flag-icon.min.css">
     <!-- END Template CSS-->
+
+    <!-- START: Custom CSS-->
+    <link rel="stylesheet" href="dist/css/main.css">
+    <!-- END: Custom CSS-->
+
+    <style>
+        .horizontal-menu #header-fix .logo-bar {
+            background: transparent;
+            border-right: 1px solid var(--headerbordercolor);
+            width: 200px;
+        }
+    </style>
+
 
     @stack('styles')
 

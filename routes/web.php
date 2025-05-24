@@ -8,6 +8,7 @@ Route::get('/', function () {
 
 
   Route::get('dashboard', 'App\Http\Controllers\DashboardController@index');
-  
+
     Route::get('researchers', 'App\Http\Controllers\ResearcherController@index');
+
 

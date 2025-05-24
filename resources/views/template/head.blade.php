@@ -18,29 +18,9 @@
     <link rel="stylesheet" href="dist/vendors/flags-icon/css/flag-icon.min.css">
     <!-- END Template CSS-->
 
-    <!-- START: Page CSS-->
-    <link rel="stylesheet" href="dist/vendors/chartjs/Chart.min.css">
-    <!-- END: Page CSS-->
+    @stack('styles')
 
-    <!-- START: Page CSS-->
-    <link rel="stylesheet" href="dist/vendors/morris/morris.css">
-    <link rel="stylesheet" href="dist/vendors/weather-icons/css/pe-icon-set-weather.min.css">
-    <link rel="stylesheet" href="dist/vendors/chartjs/Chart.min.css">
-    <link rel="stylesheet" href="dist/vendors/starrr/starrr.css">
-    <link rel="stylesheet" href="dist/vendors/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="dist/vendors/ionicons/css/ionicons.min.css">
-    <link rel="stylesheet" href="dist/vendors/jquery-jvectormap/jquery-jvectormap-2.0.3.css">
-    <!-- END: Page CSS-->
 
-    <!-- START: Custom CSS-->
-    <link rel="stylesheet" href="dist/css/main.css">
-    <!-- END: Custom CSS-->
 
-    <style>
-        .horizontal-menu #header-fix .logo-bar {
-            background: transparent;
-            border-right: 1px solid var(--headerbordercolor);
-            width: 200px;
-    </style>
 </head>
 <!-- END Head-->

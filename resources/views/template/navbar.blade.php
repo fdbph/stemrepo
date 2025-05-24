@@ -6,7 +6,6 @@
             <li><a href="/reviewers"><i class="icon-rocket"></i>Reviewers</a></li>
         </ul>
     </li>
-    <li><a href="/upload-research"><i class="icon-home mr-1"></i>Upload Research</a></li>
     <li><a href="/research-papers"><i class="icon-home mr-1"></i>Research Paper</a></li>
 
 </ul>

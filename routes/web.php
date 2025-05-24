@@ -13,4 +13,6 @@
 
     Route::get('reviewers', 'App\Http\Controllers\ReviewerController@index');
 
+    Route::get('research-papers', 'App\Http\Controllers\ResearchPaperController@index');
+
 

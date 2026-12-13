@@ -30,7 +30,8 @@
 <!-- END: Content-->
 <!-- START: Footer-->
 <footer class="site-footer">
-    2025 © STEMHUB
+    2026 © STEMRepo
+     fdbermas
 </footer>
 <!-- END: Footer-->
 

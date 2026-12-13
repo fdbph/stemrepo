@@ -6,7 +6,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Stemhub Admin </title>
+    <title>StemRepo Admin </title>
     <link rel="shortcut icon" href="dist/images/favicon.ico" />
     <meta name="viewport" content="width=device-width,initial-scale=1">
 
